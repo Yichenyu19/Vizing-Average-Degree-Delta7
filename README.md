@@ -1,3 +1,12 @@
+**English**　/　[简体中文](README.zh.md)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cover-dark.svg">
+  <img width="100%" src="assets/cover.svg" alt="Zhen Wang · Vizing · A proper seven-colouring of the edges of K7,7">
+</picture>
+
+[![R208 preprint](assets/paper.svg)](paper/MAIN7_R208_preprint.pdf) [![Lean 4.34.0-rc1](assets/lean.svg)](lean-toolchain) [![Frozen R162 verification](assets/r162.svg)](https://github.com/Yichenyu19/Vizing-Average-Degree-Delta7/actions/runs/47845982944) [![Code only · Apache-2.0](assets/license.svg)](NOTICE)
+
 # The Vizing average degree conjecture for maximum degree seven
 
 **Zhen Wang (王震)** · [w1957474816@gmail.com](mailto:w1957474816@gmail.com)
@@ -6,7 +15,11 @@ School of Mathematics, China University of Mining and Technology, Xuzhou, China
 
 [Read the R208 preprint](paper/MAIN7_R208_preprint.pdf) · [Inspect the Lean theorem](Main7A2/Lean1R143FinalCertified.lean) · [Reproduce R162](#reproduce-the-frozen-proof) · [Cite this work](#citation-and-licensing) · [Other mathematics projects](https://github.com/Yichenyu19/math)
 
-## The result
+## In 30 seconds
+
+How few edges can a graph have if seven colours fall just short, yet deleting **any one edge** makes seven colours enough? For the graphs below, the answer is at least three times the number of vertices plus two.
+
+## The theorem
 
 Let $G$ be a finite simple connected graph of maximum degree seven. Suppose $G$ has no proper edge colouring with seven colours, but deleting any edge makes such a colouring possible. Then
 
@@ -15,6 +28,17 @@ $$
 $$
 
 The conjectured inequality $2|E(G)|\ge 6|V(G)|+3$ is equivalent to the edge bound by parity. The theorem concerns maximum degree seven only.
+
+## The proof in three minutes
+
+Write $n$ for the number of vertices and $m$ for the number of edges. The known average-degree bound of six gives $2m-6n\ge0$. A counterexample could have excess **0 or 2** only. The argument redistributes charge to restrict the local degree patterns, then uses recolouring, neighbour counts and matchings to exclude both possibilities.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/swap-dark.svg">
+  <img width="100%" src="assets/swap.svg" alt="An alternating two-colour path before and after interchanging the two colours">
+</picture>
+
+*On an isolated alternating path, exchanging the two colours preserves properness. This illustrates one move. The cover shows a seven-colourable complete bipartite graph, not a critical graph. [Figure construction](tools/figures.py).*
 
 ## Which version should I use?
 
@@ -52,6 +76,10 @@ The hosted run started with an empty project cache and reused upstream Mathlib a
 - **Formal proof** — cite R162 and its [frozen commit](https://github.com/Yichenyu19/Vizing-Average-Degree-Delta7/commit/8660a31d52ecf92c244337e878777f5004c37004). [Software citation](CITATION.cff)
 
 The existing [Apache-2.0 license](LICENSE) covers original Lean proof source and associated build tooling to the extent of the author’s rights. The [NOTICE](NOTICE) excludes manuscripts, including the archive. No separate manuscript license is specified. Third-party licenses remain applicable.
+
+## Feedback
+
+[Report a proof question, possible counterexample, reference, correction or build problem](https://github.com/Yichenyu19/Vizing-Average-Degree-Delta7/issues/new/choose). Please identify the manuscript version or exact commit.
 
 ## AI use
 

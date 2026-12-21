@@ -1,3 +1,5 @@
+**English**　/　[简体中文](README.zh.md)
+
 # The Vizing average degree conjecture for maximum degree seven
 
 **Zhen Wang (王震)** · [w1957474816@gmail.com](mailto:w1957474816@gmail.com)
