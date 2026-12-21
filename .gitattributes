@@ -1,1 +1,12 @@
+# R162 and the archived papers have byte-level manifests. Retain their line endings.
 * -text
+*.pdf binary
+/.gitattributes text eol=lf
+/.gitignore text eol=lf
+/README.md text eol=lf
+/CITATION.cff text eol=lf
+/VERIFICATION.md text eol=lf
+/paper/README.md text eol=lf
+/paper/CITATION.bib text eol=lf
+/PUBLIC_RELEASE_REPORT.md text eol=lf
+/PUBLIC_SHA256SUMS.txt text eol=lf

@@ -1,15 +1,16 @@
 cff-version: 1.2.0
-message: "If you use this formal proof, please cite the frozen verified software revision."
-title: "The Vizing Average Degree Conjecture for Maximum Degree 7"
+message: "Cite R162 for the formal proof. Use paper/CITATION.bib for the R208 preprint."
+title: "The Vizing average degree conjecture for maximum degree seven"
 type: software
 authors:
   - family-names: Wang
     given-names: Zhen
-    affiliation: "School of Mathematics, China University of Mining and Technology"
-    email: w1957474816@gmail.com
-version: R162
-commit: 8660a31d52ecf92c244337e878777f5004c37004
+    affiliation: "School of Mathematics, China University of Mining and Technology, Xuzhou, China"
+    email: "w1957474816@gmail.com"
+version: "R162"
+commit: "8660a31d52ecf92c244337e878777f5004c37004"
 repository-code: "https://github.com/Yichenyu19/Vizing-Average-Degree-Delta7"
+url: "https://github.com/Yichenyu19/Vizing-Average-Degree-Delta7/tree/8660a31d52ecf92c244337e878777f5004c37004"
 keywords:
   - graph theory
   - edge colouring
