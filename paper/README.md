@@ -6,7 +6,9 @@
 
 School of Mathematics, China University of Mining and Technology, Xuzhou, China
 
-**R208 preprint · 9 December 2026** · [PDF](MAIN7_R208_preprint.pdf) · [Standalone TeX](MAIN7_R208_preprint.tex) · [BibTeX](CITATION.bib) · [SHA-256](SHA256SUMS.txt)
+**R208 preprint · 9 December 2026**
+
+For a shorter first reading, see the [compact English and Chinese editions](compact-reading-edition/README.md). They are historical reading editions dated 12 December 2026 and do not replace R208. · [PDF](MAIN7_R208_preprint.pdf) · [Standalone TeX](MAIN7_R208_preprint.tex) · [BibTeX](CITATION.bib) · [SHA-256](SHA256SUMS.txt)
 
 The first 54 pages contain the main text. The remaining 95 pages contain technical appendices and references. See [theorem and formal proof](../README.md) for the R162 software citation, verification scope and AI disclosure.
 
