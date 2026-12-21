@@ -2,8 +2,8 @@
 
 A Lean 4 formalization of an edge-density theorem for finite simple 7-critical graphs.
 
-**Zhen Wang (王震)** · School of Mathematics, China University of Mining and Technology  
-Contact: w1957474816@gmail.com
+**Zhen Wang (王震)** · School of Mathematics, China University of Mining and Technology, Xuzhou, China
+Contact: [w1957474816@gmail.com](mailto:w1957474816@gmail.com)
 
 [![Independent verification](https://github.com/Yichenyu19/Vizing-Average-Degree-Delta7/actions/workflows/main7-replay.yml/badge.svg)](https://github.com/Yichenyu19/Vizing-Average-Degree-Delta7/actions/runs/47845982944)
 
@@ -113,4 +113,4 @@ The Lean module layout, dependency configuration, source manifest and workflow a
 
 Original Lean proof source and associated build tooling, to the extent of rights held by the author, are licensed under Apache-2.0. Manuscripts are excluded from this grant. The manuscript files are not covered by the Apache-2.0 license grant; see [NOTICE](NOTICE). Existing third-party licenses remain applicable.
 
-For software citation metadata, see [CITATION.cff](CITATION.cff). For reproducibility, refer to the frozen revision and verification run linked above. Formal verification does not by itself establish originality or replace mathematical peer review.
+For software citation metadata, see [CITATION.cff](CITATION.cff). For the R208 manuscript, see [paper/CITATION.bib](paper/CITATION.bib). For reproducibility, refer to the frozen revision and verification run linked above. Formal verification does not by itself establish originality or replace mathematical peer review.
