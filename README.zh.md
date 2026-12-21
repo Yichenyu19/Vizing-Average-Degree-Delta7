@@ -39,6 +39,7 @@ $$
 ## 深入阅读
 
 - **R208 论文**　[英文 PDF](paper/MAIN7_R208_preprint.pdf) · [TeX](paper/MAIN7_R208_preprint.tex) · [排版与校验](paper/README.zh.md)。正文 54 页，附录和参考文献 95 页。尚未经外部同行评审，优先权未确定。
+- **压缩阅读版**　[中文 PDF](paper/compact-reading-edition/vizing-average-degree-maximum-degree-seven-zh-2026-12-12.pdf) · [英文 PDF](paper/compact-reading-edition/vizing-average-degree-maximum-degree-seven-en-2026-12-12.pdf)。2026 年 12 月 12 日历史阅读版，供快速了解定理和证明思路，不替代 R208 主稿或 R162 形式化源码。
 - **R162 形式化**　[冻结提交](https://github.com/Yichenyu19/Vizing-Average-Degree-Delta7/tree/8660a31d52ecf92c244337e878777f5004c37004) · [核验入口](Verify.lean)。定理 `Main7A2.Lean1R143.main7_verified` 从[七临界图的定义](Main7/Critical.lean)推出边数下界。
 - **GitHub Actions**　[2026 年 12 月 7 日的验证](https://github.com/Yichenyu19/Vizing-Average-Degree-Delta7/actions/runs/47845982944) 从空项目缓存重建 R162，并用零信任级别核验发布定理。它早于 R208 文稿，不能据此断言论文的每一段推导都已核验。
 - [历史 R92 草稿](paper/archive/R92/)和[早期记录](audit/)保留供追溯。

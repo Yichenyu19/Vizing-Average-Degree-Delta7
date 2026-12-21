@@ -17,3 +17,6 @@ The [R208 manuscript](paper/README.md) remains a preprint. The [supplied checksu
 The guide distinguishes [R208 BibTeX](paper/CITATION.bib) from the [R162 software citation](CITATION.cff). The latter was validated against CFF 1.2.0. The original [license](LICENSE) and [notice](NOTICE) remain unchanged. Manuscripts are excluded from the software grant. Neither peer review nor priority follows from verification.
 
 The release manifest covers every tracked file except itself. Run `sha256sum -c PUBLIC_SHA256SUMS.txt` with GNU coreutils at the repository root. The original source and manuscript manifests retain their narrower scopes.
+## Compact reading editions
+
+Two user-supplied PDFs dated 12 December 2026 were added under `paper/compact-reading-edition/`. The English edition has 14 pages and the Chinese edition has 12 pages. Both state the theorem $|E(G)|\ge3|V(G)|+2$, include Zhen Wang, the China University of Mining and Technology affiliation and the contact email, and are marked as historical compact reading editions. They do not replace R208 or the R162 formal proof.
