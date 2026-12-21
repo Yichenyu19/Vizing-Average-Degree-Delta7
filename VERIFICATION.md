@@ -1,3 +1,5 @@
+**English**　/　[简体中文](VERIFICATION.zh.md)
+
 # Verification record
 
 ## Certified statement

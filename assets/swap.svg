@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 282" role="img">
+<title>Alternating path on five vertices before and after a colour swap</title>
+<rect width="1200" height="282" rx="14" fill="#f4f5ef"/>
+<path d="M65.00,175.00 L171.00,99.00" fill="none" stroke="#007369" stroke-width="9" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="118" y="183" fill="#007369" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="400" font-style="normal" text-anchor="middle" letter-spacing="0">α</text>
+<path d="M171.00,99.00 L277.00,175.00" fill="none" stroke="#ad5807" stroke-width="9" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="224" y="110" fill="#ad5807" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="400" font-style="normal" text-anchor="middle" letter-spacing="0">β</text>
+<path d="M277.00,175.00 L383.00,99.00" fill="none" stroke="#007369" stroke-width="9" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="330" y="183" fill="#007369" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="400" font-style="normal" text-anchor="middle" letter-spacing="0">α</text>
+<path d="M383.00,99.00 L489.00,175.00" fill="none" stroke="#ad5807" stroke-width="9" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="436" y="110" fill="#ad5807" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="400" font-style="normal" text-anchor="middle" letter-spacing="0">β</text>
+<circle cx="65.00" cy="175.00" r="13" fill="#f4f5ef" stroke="#102d49" stroke-width="4" opacity="1"/>
+<text x="65" y="228" fill="#102d49" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="400" font-style="normal" text-anchor="middle" letter-spacing="0">v₀</text>
+<circle cx="171.00" cy="99.00" r="13" fill="#f4f5ef" stroke="#102d49" stroke-width="4" opacity="1"/>
+<text x="171" y="64" fill="#102d49" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="400" font-style="normal" text-anchor="middle" letter-spacing="0">v₁</text>
+<circle cx="277.00" cy="175.00" r="13" fill="#f4f5ef" stroke="#102d49" stroke-width="4" opacity="1"/>
+<text x="277" y="228" fill="#102d49" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="400" font-style="normal" text-anchor="middle" letter-spacing="0">v₂</text>
+<circle cx="383.00" cy="99.00" r="13" fill="#f4f5ef" stroke="#102d49" stroke-width="4" opacity="1"/>
+<text x="383" y="64" fill="#102d49" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="400" font-style="normal" text-anchor="middle" letter-spacing="0">v₃</text>
+<circle cx="489.00" cy="175.00" r="13" fill="#f4f5ef" stroke="#102d49" stroke-width="4" opacity="1"/>
+<text x="489" y="228" fill="#102d49" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="400" font-style="normal" text-anchor="middle" letter-spacing="0">v₄</text>
+<path d="M707.00,175.00 L813.00,99.00" fill="none" stroke="#ad5807" stroke-width="9" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="760" y="183" fill="#ad5807" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="400" font-style="normal" text-anchor="middle" letter-spacing="0">β</text>
+<path d="M813.00,99.00 L919.00,175.00" fill="none" stroke="#007369" stroke-width="9" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="866" y="110" fill="#007369" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="400" font-style="normal" text-anchor="middle" letter-spacing="0">α</text>
+<path d="M919.00,175.00 L1025.00,99.00" fill="none" stroke="#ad5807" stroke-width="9" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="972" y="183" fill="#ad5807" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="400" font-style="normal" text-anchor="middle" letter-spacing="0">β</text>
+<path d="M1025.00,99.00 L1131.00,175.00" fill="none" stroke="#007369" stroke-width="9" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1078" y="110" fill="#007369" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="400" font-style="normal" text-anchor="middle" letter-spacing="0">α</text>
+<circle cx="707.00" cy="175.00" r="13" fill="#f4f5ef" stroke="#102d49" stroke-width="4" opacity="1"/>
+<text x="707" y="228" fill="#102d49" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="400" font-style="normal" text-anchor="middle" letter-spacing="0">v₀</text>
+<circle cx="813.00" cy="99.00" r="13" fill="#f4f5ef" stroke="#102d49" stroke-width="4" opacity="1"/>
+<text x="813" y="64" fill="#102d49" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="400" font-style="normal" text-anchor="middle" letter-spacing="0">v₁</text>
+<circle cx="919.00" cy="175.00" r="13" fill="#f4f5ef" stroke="#102d49" stroke-width="4" opacity="1"/>
+<text x="919" y="228" fill="#102d49" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="400" font-style="normal" text-anchor="middle" letter-spacing="0">v₂</text>
+<circle cx="1025.00" cy="99.00" r="13" fill="#f4f5ef" stroke="#102d49" stroke-width="4" opacity="1"/>
+<text x="1025" y="64" fill="#102d49" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="400" font-style="normal" text-anchor="middle" letter-spacing="0">v₃</text>
+<circle cx="1131.00" cy="175.00" r="13" fill="#f4f5ef" stroke="#102d49" stroke-width="4" opacity="1"/>
+<text x="1131" y="228" fill="#102d49" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="400" font-style="normal" text-anchor="middle" letter-spacing="0">v₄</text>
+<path d="M550,142 H646 l-22,-22 M646,142 l-22,22" fill="none" stroke="#102d49" stroke-width="4" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
