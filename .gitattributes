@@ -8,3 +8,5 @@
 /VERIFICATION.md text eol=lf
 /paper/README.md text eol=lf
 /paper/CITATION.bib text eol=lf
+/PUBLIC_RELEASE_REPORT.md text eol=lf
+/PUBLIC_SHA256SUMS.txt text eol=lf

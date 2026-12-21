@@ -1,10 +1,17 @@
-# Manuscript
+# The Vizing average degree conjecture for maximum degree seven
 
-**Current version: R208 (preprint).**
+**Zhen Wang (王震)** · [w1957474816@gmail.com](mailto:w1957474816@gmail.com)
 
-- [Read the PDF](MAIN7_R208_preprint.pdf) (149 pages: 54 main text, 95 appendices and references).
-- [LaTeX source](MAIN7_R208_preprint.tex)
-- [SHA-256 checksums](SHA256SUMS.txt)
-- [Historical drafts](archive/)
+School of Mathematics, China University of Mining and Technology, Xuzhou, China
 
-The manuscript has not been externally refereed. See the [repository overview](../README.md) for the formal theorem, verification and AI use disclosure.
+**R208 preprint · 9 December 2026** · [PDF](MAIN7_R208_preprint.pdf) · [Standalone TeX](MAIN7_R208_preprint.tex) · [BibTeX](CITATION.bib) · [SHA-256](SHA256SUMS.txt)
+
+The first 54 pages contain the main text. The remaining 95 pages contain technical appendices and references. See [theorem and formal proof](../README.md) for the R162 software citation, verification scope and AI disclosure.
+
+To typeset the paper, copy the TeX file into an empty directory and run the following command three times to resolve references. The supplied PDF reports MiKTeX pdfTeX 1.40.28. The bibliography is embedded.
+
+```sh
+pdflatex -no-shell-escape -halt-on-error -interaction=nonstopmode MAIN7_R208_preprint.tex
+```
+
+The manuscript has not been externally refereed. The [archive](archive/) preserves the superseded R92 draft. See [NOTICE](../NOTICE) for the exclusion of manuscripts from the software license.

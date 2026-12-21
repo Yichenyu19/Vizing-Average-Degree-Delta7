@@ -1,32 +1,19 @@
-# Public release acceptance report
+# Release checks for the maximum-degree-seven case
 
-Date: 21 December 2026
-Repository: `Yichenyu19/Vizing-Average-Degree-Delta7`
-Audited base: `439fa2fcbef971837f28a14ec2d9837f8c205801`
-Publication branch: `codex/clarify-delta7-evidence`
+21 December 2026 · [Reader guide](README.md) · [SHA-256 manifest](PUBLIC_SHA256SUMS.txt)
 
-## Result
+## Frozen formal proof
 
-The README now shows the author as Zhen Wang (王震), gives the full School of Mathematics, China University of Mining and Technology, Xuzhou, China affiliation and contact email, and separates the R208 manuscript from the frozen R162 formal-proof citation. `paper/CITATION.bib` provides the R208 preprint entry. The theorem source and frozen proof history were not changed.
+The [R162 Actions run](https://github.com/Yichenyu19/Vizing-Average-Degree-Delta7/actions/runs/47845982944) succeeded on [8660a31](https://github.com/Yichenyu19/Vizing-Average-Degree-Delta7/tree/8660a31d52ecf92c244337e878777f5004c37004). It built the certified import closure and checked the release wrapper at trust zero. This historical run applies to R162. No new hosted theorem build is claimed.
 
-## Checks completed
+Local verification against [the source list](SOURCE_SHA256.json) matched the lengths and SHA-256 digests of all 1,170 files. The proof directories, [entry point](Verify.lean), toolchain, Lake configuration and workflow are unchanged from that revision. The scan of 1,168 tracked Lean files found no active placeholders, custom axiom declarations or uses of native decision tactics. Comment text is excluded.
 
-- `git diff --check` passed.
-- The CFF 1.2.0 JSON Schema check passed for `CITATION.cff`.
-- The R208 PDF has 149 pages, title metadata, author metadata and the author, affiliation and email on the manuscript pages.
-- The frozen GitHub Actions run 47845982944 is recorded as successful for commit `8660a31d52ecf92c244337e878777f5004c37004`.
-- The public `Verify.lean` endpoint and `Main7A2.Lean1R143FinalCertified.lean` remain the cited formal proof entry points. No active `sorry`, `sorryAx`, `admit`, custom `axiom` or `native_decide` declaration was found in the repository Lean sources. Two scan hits are explanatory comments, not declarations.
-- No tracked `.lake`, `.olean`, `.ilean`, `node_modules`, `__pycache__` or `.venv` files were found.
-- No absolute local path, credential, token or private archive reference was found in the public text scan.
+## R208 manuscript
 
-## Evidence boundaries
+The [R208 manuscript](paper/README.md) remains a preprint. The [supplied checksums](paper/SHA256SUMS.txt) matched both files. Three local pdfLaTeX passes with MiKTeX 25.12 and pdfTeX 1.40.28 reproduced the extracted text and the 90 dpi rendering of all 149 pages. Six underfull line warnings occurred. No reference or content mismatch was found. Title, author, affiliation and email were checked. The [R92 archive](paper/archive/) retains its original anonymous draft and metadata.
 
-The R162 GitHub Actions result is a frozen replay of the cited commit. The current branch changes documentation and citation metadata only. Formal verification applies to the named theorem and its transitive dependencies. It does not establish originality, priority, peer review or publication.
+## Reader-facing changes
 
-## Licensing
+The guide distinguishes [R208 BibTeX](paper/CITATION.bib) from the [R162 software citation](CITATION.cff). The latter was validated against CFF 1.2.0. The original [license](LICENSE) and [notice](NOTICE) remain unchanged. Manuscripts are excluded from the software grant. Neither peer review nor priority follows from verification.
 
-The repository's existing Apache-2.0 software scope and `NOTICE` were retained. Manuscripts remain excluded from that grant as stated in `NOTICE`.
-
-## Remaining limitations
-
-The R208 manuscript remains a preprint and has not been externally refereed. The current branch has no new theorem build because no theorem source was changed. The Actions badge continues to identify the frozen R162 replay rather than the documentation-only branch.
+The release manifest covers every tracked file except itself. Run `sha256sum -c PUBLIC_SHA256SUMS.txt` with GNU coreutils at the repository root. The original source and manuscript manifests retain their narrower scopes.
